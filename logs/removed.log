@@ -1,0 +1,88 @@
+com.amazon.amazonvideo.livingroom | full:Success | user0:Success
+com.sonyliv | full:Success | user0:Failure [not installed for 0]
+in.startv.hotstar | full:Success | user0:Failure [not installed for 0]
+org.videolan.vlc | full:Success | user0:Failure [not installed for 0]
+com.google.android.youtube.tv | full:Success | user0:Success
+com.google.android.youtube.tvmusic | full:Success | user0:Success
+com.google.android.videos | full:Success | user0:Success
+com.google.android.play.games | full:Success | user0:Success
+com.google.android.apps.mediashell | full:Success | user0:Success
+com.google.android.backdrop | full:Success | user0:Success
+com.google.android.marvin.talkback | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.mitv.tvhome.atv | full:Success | user0:Success
+com.mitv.tvhome.mitvplus | full:Success | user0:Failure [not installed for 0]
+com.mitv.videoplayer | full:Success | user0:Success
+com.xm.webcontent | full:Success | user0:Success
+com.miui.tv.analytics | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.statistic | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.mitv.updateservice | full:Success | user0:Success
+com.xiaomo.tv.milegal | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+co.sensara.tv.mitv | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+co.sensara.tv.mitv.res | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.mitv.milinkservice | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.mitv.gallery | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.mitv.mediaexplorer | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.mimusic2 | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+android.autoinstalls.config.xioami.dangal | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+android.autoinstalls.config.xiaomi.amelie | full:Success | user0:Failure [not installed for 0]
+com.google.android.gms | full:Success | user0:cmd: Failure calling service package: Broken pipe (32)
+com.google.android.gsf | full:cmd: Can't find service: package | user0:cmd: Can't find service: package
+com.android.vending | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.katniss | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.speech.pumpkin | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.tts | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.tv.remote.service | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.syncadapters.calendar | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.backuptransport | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.feedback | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.partnersetup | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.onetimeinitializer | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.sss.authbridge | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.tv.bugreportsender | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.tv.frameworkpackagestubs | full:adb.exe: device offline | user0:adb.exe: device offline
+com.google.android.gms | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.gsf | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.android.vending | full:Success | user0:Success
+com.google.android.katniss | full:Success | user0:Success
+com.google.android.speech.pumpkin | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.tts | full:Success | user0:Success
+com.google.android.tv.remote.service | full:Success | user0:Success
+com.google.android.syncadapters.calendar | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.backuptransport | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.feedback | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.partnersetup | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.onetimeinitializer | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.sss.authbridge | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.tv.bugreportsender | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.tv.frameworkpackagestubs | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.tvrecommendations | full:Success | user0:Success
+com.google.android.leanbacklauncher.recommendations | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.android.dreams.basic | user0:Success
+org.chromium.webview_shell | user0:Success
+com.android.camera2 | user0:Success
+com.android.gallery3d | user0:Success
+com.android.htmlviewer | user0:Success
+com.android.printspooler | user0:Success
+com.android.wallpaperbackup | user0:Success
+com.android.wallpapercropper | user0:Success
+com.android.smspush | user0:Success
+com.android.cts.ctsshim | user0:Success
+com.android.cts.priv.ctsshim | user0:Success
+com.android.companiondevicemanager | user0:Success
+com.android.providers.calendar | user0:Success
+com.android.providers.contacts | user0:Success
+com.android.providers.userdictionary | user0:Success
+com.android.location.fused | user0:Success
+com.android.backupconfirm | user0:Success
+com.android.sharedstoragebackup | user0:Success
+com.android.statementservice | user0:Success
+com.android.settings.intelligence | user0:Success
+com.android.onetimeinitializer | user0:Success
+com.google.android.leanbacklauncher | user0:Success
+com.mitv.tvlock | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.android.TV.audio | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.tungsten.setupwraith | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.mitv.tvmanager | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.xiaomi.android.tvsetup.partnercustomizer | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
+com.google.android.tungsten.setupwraith | RESTORED (install-existing): without it com.droidlogic.tv.settings crashes at boot (BluetoothAutoPairReceiver -> missing BtSetupActivity)
+com.xiaomi.android.tvsetup.partnercustomizer | RESTORED (install-existing): it supplies the Google home's partner config; without it the Inputs button disappears

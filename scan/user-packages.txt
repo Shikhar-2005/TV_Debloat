@@ -1,0 +1,5 @@
+﻿package:/data/app/android.autoinstalls.config.xiaomi.amelie-9WXnEwZIPzQh07sJnlKeWg==/base.apk=android.autoinstalls.config.xiaomi.amelie
+package:/data/app/com.mitv.tvhome.mitvplus-pE9nxXUpmSdulUAJQA1tQg==/base.apk=com.mitv.tvhome.mitvplus
+package:/data/app/com.sonyliv-Tv2CHOfm1hCMXfiANbvb-Q==/base.apk=com.sonyliv
+package:/data/app/in.startv.hotstar-SGUVf-UtCCHbvCMr0wtYNQ==/base.apk=in.startv.hotstar
+package:/data/app/org.videolan.vlc-V2tCwwCsvka2Jv0zT3y1Ww==/base.apk=org.videolan.vlc
