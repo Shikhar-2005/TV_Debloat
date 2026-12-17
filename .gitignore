@@ -1,0 +1,4 @@
+inputs-launcher/build/
+inputs-launcher/*.apk
+*.keystore
+*.idsig

@@ -20,9 +20,9 @@ done over Wi-Fi with adb. Goal: keep only what is needed to use the TV as a scre
 
 | | Before | After |
 |---|---|---|
-| Apps installed (user 0) | ~110 | 38 |
+| Apps installed (user 0) | ~110 | 38 (+ inputs launcher, − Google home) |
 | `/data` used | 1.9 GB | 374 MB |
-| Free RAM after boot | ~338 MB | ~523 MB |
+| Free RAM after boot | ~338 MB | ~548 MB |
 
 Removed: PatchWall and its feeds, Mi Video, Xiaomi updater, analytics and tracking, Sensy,
 MiLink, Xiaomi gallery/music/media apps, Google Play Services, Play Store, Assistant and
@@ -30,7 +30,7 @@ voice, Chromecast, YouTube, Play Movies/Games, Google backup/feedback/sync, home
 recommendations, preinstalled streaming apps, and unused Android extras.
 
 Kept: Android core, TV Settings, the Amlogic input/picture/sound apps, Xiaomi TV service,
-Live TV, Wi-Fi/network helpers, WebView, keyboard, and the Google TV home (for its Inputs button).
+Live TV, Wi-Fi/network helpers, WebView and keyboard. The Google TV home is replaced by the inputs launcher below.
 
 Full keep and remove lists, with reasons: [docs/debloat-plan.md](docs/debloat-plan.md).
 What was actually run on the TV: [logs/removed.log](logs/removed.log).
@@ -87,6 +87,50 @@ were fully uninstalled and must be reinstalled from a store.
 - The factory APKs stay in the read-only `/system` partition. They take no RAM or CPU, and that
   space can't be reused anyway. Deleting them needs root.
 - Removing the Play Services update can make Android soft-reboot once. The script waits for it.
+
+## Inputs launcher (home screen)
+
+[`inputs-launcher/`](inputs-launcher/) is a 16 KB home-screen app that replaces the Google TV home.
+At power-on (and on Home) the TV shows only its inputs as big tiles filling the screen,
+plus Settings:
+
+![Inputs launcher](inputs-launcher/screenshot.png)
+
+- Every hardware input the TV reports is shown: AV, HDMI 1/2/3, Antenna TV, and any others.
+  More than 6 tiles wrap into two rows.
+- Each input shows its live state, from the TV's input framework: **Connected** (signal present),
+  **No signal** (the TV reports "standby": device plugged in but off, or no picture), or
+  **Not connected**. Connected inputs move to the left automatically; the screen re-checks
+  every 2 seconds while it is showing. Antenna TV has no status (the tuner can't detect an antenna).
+- OK on a tile switches to that input through Live TV. The last used input is pre-selected.
+- Names follow Settings → Inputs: rename an input there (e.g. "PS5") or hide it to remove its tile.
+- The remote's ☰ button also opens Settings. Back does nothing (it is the home screen).
+
+Build (needs a JDK plus Google's build-tools r34 and platform 28 unzipped into `../tools`,
+see the top of `build.ps1`):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File inputs-launcher\build.ps1
+```
+
+Install and make it the home screen. The Google TV home declares a higher HOME priority than
+any normal app, so it has to be removed for the user or it always wins:
+
+```bash
+adb install -r inputs-launcher/inputs-launcher.apk
+adb shell pm uninstall --user 0 com.google.android.tvlauncher
+adb shell cmd package set-home-activity tv.debloat.inputs/.MainActivity
+```
+
+Undo (Google home back):
+
+```bash
+adb shell cmd package install-existing com.google.android.tvlauncher
+adb uninstall tv.debloat.inputs
+```
+
+Build note: d8 from build-tools r34 crashes on anonymous/inner classes compiled by JDK 23,
+so `MainActivity` uses only lambdas and static nested classes.
 
 ## Not done (yet)
 

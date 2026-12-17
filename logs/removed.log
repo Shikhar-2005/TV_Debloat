@@ -86,3 +86,4 @@ com.xiaomi.mitv.tvmanager | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:
 com.xiaomi.android.tvsetup.partnercustomizer | full:Failure [DELETE_FAILED_INTERNAL_ERROR] | user0:Success
 com.google.android.tungsten.setupwraith | RESTORED (install-existing): without it com.droidlogic.tv.settings crashes at boot (BluetoothAutoPairReceiver -> missing BtSetupActivity)
 com.xiaomi.android.tvsetup.partnercustomizer | RESTORED (install-existing): it supplies the Google home's partner config; without it the Inputs button disappears
+com.google.android.tvlauncher | user0:Success | replaced by tv.debloat.inputs (inputs-launcher) as the home screen; Google home's HOME priority always beats other launchers
